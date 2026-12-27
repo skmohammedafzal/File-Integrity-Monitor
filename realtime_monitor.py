@@ -44,7 +44,7 @@ class SecurityMonitor(FileSystemEventHandler):
 
         time.sleep(0.3)
 
-        path = os.path.normpath(event.src_path)
+        path = os.path.normpath(os.path.relpath(event.src_path))
 
         if not os.path.isfile(path):
             return
@@ -68,7 +68,7 @@ class SecurityMonitor(FileSystemEventHandler):
 
         time.sleep(0.3)
 
-        path = os.path.normpath(event.src_path)
+        path = os.path.normpath(os.path.relpath(event.src_path))
 
         if os.path.isfile(path):
             current_hash = generate_hash(path)
@@ -82,7 +82,7 @@ class SecurityMonitor(FileSystemEventHandler):
         if event.is_directory:
             return
 
-        path = os.path.normpath(event.src_path)
+        path = os.path.normpath(os.path.relpath(event.src_path))
 
         if path in self.baseline:
             del self.baseline[path]
