@@ -1,0 +1,5 @@
+{
+    "monitored_files\\file1.txt": "513fc8eb36e483fd0ccb98d4b1fb35d913a010aac29b6dc19706b5c035b2bdc0",
+    "monitored_files\\file2.txt": "23872b817b21f7744ae30e7bdd1e51d08100788f99ffc637b35e3489d17dae30",
+    "monitored_files\\generate_report.py": "9b196312004beb5b68bfea974c0525b939de8586f3fffc73f8f334a059678201"
+}
